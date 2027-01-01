@@ -1,0 +1,13 @@
+---
+layout: inner
+position: right
+title: 'CV'
+date: 2027-01-01 11:31:34
+categories: aboutme
+tags: 
+featured_image: '/img/posts/01_bloc-jams-angular-1130x864-2x.png'
+project_link: 'https://jiwon-ban-github.io/CV'
+button_icon: 'github'
+button_text: 'Read more'
+lead_text: 'Curriculum Vitae'
+---
