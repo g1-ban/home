@@ -15,12 +15,12 @@
 # in the templates via {{ site.myvariable }}.
 title: "Jiwon Ban"
 email: 'jiwonb@alumni.cmu.edu'
-description: "I'm a early math learning researcher, with a Bachelors of Science in Psychology from Carnegie Mellon University, PA, and a Masters in Applied Developmental and Educational Psychology from Boston Collee, MA."
+description: "I'm an early math learning researcher, with a Bachelors of Science in Psychology from Carnegie Mellon University and a Masters in Applied Developmental and Educational Psychology from Boston College."
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://jamigibbs.github.io/phantom" # the base hostname & protocol for your site, e.g. https://example.com
-twitter_username: 'jamigibbs'
-github_username: 'jamigibbs'
-medium_username: 'blog.jamigibbs.com'
+url: "https://jiwon-ban.github.io" # the base hostname & protocol for your site, e.g. https://example.com
+twitter_username: 'TBA'
+github_username: 'jiwon-ban'
+medium_username: 'TBA'
 
 # Build settings
 markdown: kramdown
