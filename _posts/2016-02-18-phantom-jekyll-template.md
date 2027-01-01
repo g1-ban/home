@@ -1,13 +1,13 @@
 ---
 layout: inner
 position: left
-title: 'Phantom'
-date: 2016-02-20 21:15:00
-categories: development design
-tags: Jekyll Sass Bootstrap
+title: 'Bucket List'
+date: 2027-01-01 00:44:00
+categories: personal
+tags: private
 featured_image: '/img/posts/04_phantom-jekyll-1130x864-2x.png'
-project_link: 'https://github.com/jamigibbs'
+project_link: 'https://jiwon-ban.github.io/bucketlist'
 button_icon: 'flask'
 button_text: 'Visit Project'
-lead_text: "A minimalist Jekyll theme that you're looking at it right now"
+lead_text: "Goals for 2027"
 ---
