@@ -9,7 +9,7 @@ permalink: /bucketlist/
 > List created January 1st, 2027.
 > Last updated 1:57am, January 1st, 2027.
 >
-> _My heart is in the work._
+> _Find joy in the little moments._
 
 *   Take Otis on an outdoor adventure once a month (see/taste/smell something new)
 *   Get my Masters degree (better late than never)
